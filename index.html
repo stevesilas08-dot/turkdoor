@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TurkDoor by Steve | Premium Turkey Doors - 5 Star Rated</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+body{background:#D6EAF8;color:#111}
+.top{background:#0A2540;color:#fff;padding:12px;text-align:center;font-size:16px;font-weight:900}
+.top a{color:#fff;text-decoration:none}
+header{background:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.1);flex-wrap:wrap;gap:10px}
+.logo{font-weight:900;font-size:20px;line-height:1;color:#0A2540}
+.logo small{color:#0088CC;font-size:12px;letter-spacing:1px}
+.btn{background:#25D366;color:#fff;padding:12px 18px;border-radius:50px;text-decoration:none;font-weight:bold;display:inline-block}
+.btn-yellow{background:#FFC700;color:#111}
+.btn-blue{background:#0088CC;color:#fff}
+.hero{position:relative;overflow:hidden;background:#0A2540;color:#fff;padding:55px 20px;text-align:center}
+.hero h1{font-size:36px;line-height:1.1;position:relative;z-index:2}
+.hero h1 span{color:#FFC700}
+.hero p{margin:15px 0;font-size:15px;position:relative;z-index:2}
+.hero .btn,.hero .wa-big{position:relative;z-index:2}
+.stars{position:absolute;inset:0;pointer-events:none}
+.star{position:absolute;color:#FFD700;font-size:22px;animation:twinkle 1.8s infinite alternate;text-shadow:0 0 10px #FFD700,0 0 20px #fff}
+.star:nth-child(1){top:12%;left:8%}
+.star:nth-child(2){top:18%;left:88%;font-size:30px;animation-delay:.3s}
+.star:nth-child(3){top:55%;left:4%;font-size:16px;animation-delay:.6s}
+.star:nth-child(4){top:70%;left:92%;animation-delay:.9s}
+.star:nth-child(5){top:10%;left:48%;font-size:28px;animation-delay:1.2s}
+.star:nth-child(6){top:65%;left:18%;font-size:14px;animation-delay:.2s}
+.star:nth-child(7){top:28%;left:75%;font-size:18px;animation-delay:.8s}
+.star:nth-child(8){top:80%;left:55%;animation-delay:1s}
+@keyframes twinkle{from{opacity:.3;transform:scale(.8)}to{opacity:1;transform:scale(1.2)}}
+.stars-badge{background:#fff;color:#0A2540;display:inline-block;padding:10px 18px;border-radius:50px;font-weight:900;margin:10px 0;font-size:15px;position:relative;z-index:2}
+.stars-badge span{color:#FFB800;font-size:18px}
+.wa-big{background:#fff;color:#111;display:inline-block;padding:14px 22px;border-radius:15px;font-size:20px;font-weight:900;margin:10px 5px;text-decoration:none}
+.wa-big span{color:#25D366}
+.section{padding:30px 15px;max-width:1100px;margin:auto}
+.section h2{text-align:center;font-size:26px;color:#0A2540}
+.section p.sub{text-align:center;color:#333;margin:8px 0 20px}
+.list{display:flex;flex-direction:column;gap:18px}
+.car{background:#fff;border-radius:18px;overflow:hidden;display:flex;box-shadow:0 4px 15px rgba(10,37,64,.15);position:relative;border:2px solid #B8D4F0}
+.car::before{content:"⭐";position:absolute;top:10px;right:12px;font-size:22px;z-index:2}
+.door-view{width:45%;min-height:280px;display:flex;align-items:center;justify-content:center;background:#EAF2FB;padding:20px;position:relative}
+.door{width:160px;height:240px;border-radius:8px 8px 4px 4px;position:relative;box-shadow:0 8px 20px rgba(0,0,0,.25);border:4px solid rgba(0,0,0,.15)}
+.door::before{content:"";position:absolute;left:20px;right:20px;top:20px;height:70px;border:2px solid rgba(255,255,255,.4);border-radius:4px}
+.door::after{content:"";position:absolute;left:20px;right:20px;top:110px;height:70px;border:2px solid rgba(255,255,255,.4);border-radius:4px}
+.handle{position:absolute;right:12px;top:120px;width:28px;height:8px;background:#FFD700;border-radius:10px;box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.handle::before{content:"";position:absolute;right:-2px;top:-4px;width:10px;height:16px;background:#FFD700;border-radius:50%}
+.door-label{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-size:11px;font-weight:900;letter-spacing:1px;color:rgba(255,255,255,.9);text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.car-info{padding:18px;flex:1}
+.car-info h3{font-size:22px;color:#0A2540}
+.car-info .tag{display:inline-block;background:#0A2540;color:#fff;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:bold;margin:6px 0}
+.star-row{color:#FFB800;font-size:16px;margin:4px 0}
+.star-row span{color:#555;font-size:12px;font-weight:bold}
+.specs{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.specs div{background:#EAF2FB;padding:8px 12px;border-radius:10px;font-size:13px;text-align:center;flex:1;min-width:80px}
+.specs b{display:block;font-size:14px;color:#0A2540}
+.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:12px;flex-wrap:wrap;gap:10px}
+.price{font-size:24px;font-weight:900;color:#0A2540}
+.price small{font-size:13px;color:#999;text-decoration:line-through;font-weight:400;display:block}
+.owner{background:#fff;border-radius:20px;padding:25px;display:flex;gap:20px;align-items:center;box-shadow:0 4px 15px rgba(10,37,64,.15);margin-bottom:20px;flex-wrap:wrap;border:2px solid #B8D4F0}
+.owner-logo{width:130px;height:130px;border-radius:50%;background:#0A2540;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;border:4px solid #FFC700;box-shadow:0 4px 15px rgba(0,0,0,.25);text-align:center}
+.mini-door{font-size:42px;line-height:1}
+.logo-text{color:#fff;font-weight:900;font-size:20px;line-height:1;margin-top:2px}
+.logo-text span{color:#FFC700;font-size:9px;letter-spacing:1px}
+.owner-info{flex:1;min-width:260px}
+.owner-info h3{font-size:22px;color:#0A2540}
+.owner-info p{color:#555;font-size:14px;margin:6px 0;line-height:1.6}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px}
+.loc-card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 4px 12px rgba(10,37,64,.12);border-top:5px solid #0088CC;position:relative}
+.loc-card::after{content:"⭐";position:absolute;top:10px;right:12px;font-size:18px}
+.loc-card.hq{border-top:5px solid #FFC700;background:#0A2540;color:#fff;grid-column:span 3}
+.loc-card.hq p{color:#ddd}
+.flag-row{display:flex;align-items:center;gap:10px}
+.flag-row img{width:48px;height:34px;border-radius:5px;border:1px solid #ddd;object-fit:cover}
+.country-badge{display:inline-block;padding:8px 14px;border-radius:50px;font-weight:900;font-size:14px;color:#fff;background:#0A2540}
+.loc-card.hq .country-badge{background:#FFC700;color:#111}
+.loc-card h4{font-size:18px;margin:10px 0 6px;color:#0A2540}
+.loc-card.hq h4{color:#fff}
+.loc-card p{font-size:13px;color:#555;line-height:1.5}
+.loc-card.hq p{color:#eee}
+.loc-card .btn{margin-top:10px;font-size:13px;padding:10px 14px}
+.review{background:#fff;border-radius:18px;padding:20px;text-align:center;box-shadow:0 4px 12px rgba(10,37,64,.12);margin:15px 0;border:2px solid #B8D4F0}
+.review .big-stars{font-size:32px;color:#FFB800;letter-spacing:4px}
+.cta-box{background:#0A2540;color:#fff;text-align:center;padding:35px 20px;border-radius:20px;margin:20px 0}
+.cta-box h2{color:#FFC700}
+.contact{background:#fff;padding:25px;border-radius:15px;text-align:center;border:2px solid #B8D4F0}
+.contact h3{font-size:22px;color:#0A2540}
+.contact .big-num{font-size:24px;font-weight:900;margin:10px 0;display:block;color:#111;text-decoration:none}
+footer{background:#0A2540;color:#fff;text-align:center;padding:20px;font-size:14px}
+footer a{color:#FFC700;font-weight:bold;text-decoration:none}
+@media(max-width:700px){.car{flex-direction:column}.door-view{width:100%}.hero h1{font-size:29px}.wa-big{font-size:17px}.loc-grid{grid-template-columns:1fr}.loc-card.hq{grid-column:span 1}}
+</style>
+</head>
+<body>
+
+<div class="top"><a href="https://wa.me/2348138458000">⭐⭐⭐⭐⭐ WHATSAPP: +234 813 845 8000 - 5 STAR RATED</a></div>
+
+<header>
+<div class="logo">TURKDOOR ⭐<br><small>BY STEVE</small></div>
+<a class="btn" href="https://wa.me/2348138458000">📱 +234 813 845 8000</a>
+</header>
+
+<div class="hero">
+<div class="stars"><span class="star">⭐</span><span class="star">✨</span><span class="star">⭐</span><span class="star">✨</span><span class="star">⭐</span><span class="star">✨</span><span class="star">⭐</span><span class="star">✨</span></div>
+<h1>⭐ TURKDOOR BY STEVE ⭐<br><span>PREMIUM TURKEY DOORS</span></h1>
+<div class="stars-badge"><span>⭐⭐⭐⭐⭐</span> 5.0 Rated • Over 1,000 Happy Customers • From Istanbul to Africa</div>
+<p>Premium Turkey Doors • Direct From Istanbul • Showrooms Across Africa</p>
+<a class="wa-big" href="https://wa.me/2348138458000">💬 <span>WhatsApp:</span> +234 813 845 8000</a>
+<a class="wa-big" href="https://wa.me/97455246511">💬 <span>WhatsApp:</span> +974 5524 6511</a>
+<br>
+<a class="btn btn-blue" href="https://t.me/Stevedd-bot">✈️ TELEGRAM: @Stevedd-bot</a>
+</div>
+
+<div class="section">
+<h2>⭐ MEET TURKDOOR - A BRAND YOU CAN TRUST</h2>
+<p class="sub">Premium Turkey Doors. Direct Factory Quality. Reliable Delivery Across Africa.</p>
+<div class="owner">
+<div class="owner-logo"><div class="mini-door">🚪</div><div class="logo-text">TD<br><span>★ TURKDOOR ★</span></div></div>
+<div class="owner-info">
+<h3>TurkDoor by Steve ⭐⭐⭐⭐⭐</h3>
+<p><b>Head Office: Istanbul, Turkey</b></p>
+<p>TurkDoor is a premium door brand supplying high-quality Turkey doors to clients across Africa and beyond. We work directly with leading factories in Istanbul to deliver doors that combine elegant design, superior strength, and long-lasting durability.</p>
+<p>Every door is quality-checked, securely packaged, and shipped with full tracking. Our clients receive exactly what they ordered, on time, every time.</p>
+<p>⭐ <b>5-Star Rated Brand</b> • ✅ <b>10+ Years of Excellence</b> • ✅ <b>Over 1,000 Doors Delivered</b> • ✅ <b>Trusted by Clients in 5 African Countries</b></p>
+<a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20to%20make%20an%20enquiry">CONTACT TURKDOOR →</a>
+</div>
+</div>
+
+<div class="review">
+<div class="big-stars">⭐⭐⭐⭐⭐</div>
+<p><b>"These are the best doors I have ever bought. TurkDoor delivered to my house in Lagos, exactly the same door I saw in the picture."</b><br><span style="color:#777;font-size:13px">- Mrs. Ada, Lagos ⭐⭐⭐⭐⭐</span></p>
+</div>
+
+<h2>📍 OUR PHYSICAL LOCATIONS - VISIT US</h2>
+<p class="sub">We are not only online. Visit our showrooms and see the doors in person.</p>
+<div class="loc-grid">
+
+<div class="loc-card hq">
+<div class="flag-row"><img src="https://flagcdn.com/w80/tr.png" alt="Turkey"><span class="country-badge">TURKEY ⭐</span></div>
+<h4>HEAD OFFICE - Istanbul, Turkey</h4>
+<p><b>TurkDoor HQ - Istanbul, Turkey</b><br>Factory direct. All doors are shipped from here to Africa.<br>⭐ 5-Star HQ • 🕐 Monday - Saturday: 9am - 7pm</p>
+<a class="btn btn-yellow" href="https://wa.me/97455246511?text=Hello%20TurkDoor%2C%20I%20want%20to%20visit%20Istanbul%20HQ">CHAT ISTANBUL HQ →</a>
+</div>
+
+<div class="loc-card"><div class="flag-row"><img src="https://flagcdn.com/w80/ng.png" alt="Nigeria"><span class="country-badge">NIGERIA</span></div><h4>Lagos, Nigeria</h4><p><b>TurkDoor Nigeria - Lekki Showroom</b><br>Lekki, Lagos • ⭐ 5-Star Rated<br>🕐 Monday - Saturday: 9am - 6pm</p><a class="btn" href="https://wa.me/2348138458000?text=Hello%2C%20I%20want%20to%20visit%20Lagos%20Showroom">VISIT LAGOS →</a></div>
+
+<div class="loc-card"><div class="flag-row"><img src="https://flagcdn.com/w80/ng.png" alt="Nigeria"><span class="country-badge">NIGERIA</span></div><h4>Abuja, Nigeria</h4><p><b>TurkDoor Abuja</b><br>Wuse 2, Abuja • ⭐ 5-Star Rated<br>🕐 Monday - Saturday: 9am - 6pm</p><a class="btn" href="https://wa.me/2348138458000?text=Hello%2C%20I%20want%20to%20visit%20Abuja%20Showroom">VISIT ABUJA →</a></div>
+
+<div class="loc-card"><div class="flag-row"><img src="https://flagcdn.com/w80/gh.png" alt="Ghana"><span class="country-badge">GHANA</span></div><h4>Accra, Ghana</h4><p><b>TurkDoor Ghana</b><br>East Legon, Accra • ⭐ 5-Star Rated<br>🕐 Monday - Saturday: 9am - 6pm</p><a class="btn" href="https://wa.me/2348138458000?text=Hello%2C%20I%20want%20to%20visit%20Accra%20Showroom">VISIT ACCRA →</a></div>
+
+<div class="loc-card"><div class="flag-row"><img src="https://flagcdn.com/w80/ke.png" alt="Kenya"><span class="country-badge">KENYA</span></div><h4>Nairobi, Kenya</h4><p><b>TurkDoor Kenya</b><br>Westlands, Nairobi • ⭐ 5-Star Rated<br>🕐 Monday - Saturday: 9am - 6pm</p><a class="btn" href="https://wa.me/2348138458000?text=Hello%2C%20I%20want%20to%20visit%20Nairobi%20Showroom">VISIT NAIROBI →</a></div>
+
+<div class="loc-card"><div class="flag-row"><img src="https://flagcdn.com/w80/za.png" alt="South Africa"><span class="country-badge">SOUTH AFRICA</span></div><h4>Johannesburg, South Africa</h4><p><b>TurkDoor South Africa</b><br>Sandton, Johannesburg • ⭐ 5-Star Rated<br>🕐 Monday - Saturday: 9am - 6pm</p><a class="btn" href="https://wa.me/2348138458000?text=Hello%2C%20I%20want%20to%20visit%20Johannesburg%20Showroom">VISIT JOBURG →</a></div>
+
+<div class="loc-card"><div class="flag-row"><img src="https://flagcdn.com/w80/cm.png" alt="Cameroon"><span class="country-badge">CAMEROON</span></div><h4>Douala, Cameroon</h4><p><b>TurkDoor Cameroon</b><br>Bonanjo, Douala • ⭐ 5-Star Rated<br>🕐 Monday - Saturday: 9am - 6pm</p><a class="btn" href="https://wa.me/2348138458000?text=Hello%2C%20I%20want%20to%20visit%20Douala%20Showroom">VISIT DOUALA →</a></div>
+
+</div>
+</div>
+
+<div class="section" style="padding-top:0">
+<h2>⭐ 8 DOORS - 5 STAR COLLECTION</h2>
+<p class="sub">Every door is 5 stars. Tap ORDER - It will open WhatsApp directly to TurkDoor.</p>
+<div class="list">
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#9a9a9a,#c2c2c2,#9a9a9a)"><div class="handle"></div><div class="door-label" style="color:#111">ASH ⭐</div></div></div><div class="car-info"><h3>Ash Door - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 128 Customers Have Bought</span></div><span class="tag">⭐ BEST SELLER • IN STOCK</span><div class="specs"><div><b>Ash</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Turkey PVC</b>Material</div><div><b>Soundproof</b>Feature</div></div><div class="price-row"><div class="price">₦250,000<small>₦300,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20Ash%20Door%20N250k">ORDER ON WHATSAPP →</a></div></div></div>
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#0A2540,#143D66,#0A2540)"><div class="handle"></div><div class="door-label">DARK BLUE ⭐</div></div></div><div class="car-info"><h3>Dark Blue Door - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 96 Customers Have Bought</span></div><span class="tag">⭐ LUXURY • IN STOCK</span><div class="specs"><div><b>Dark Blue</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Turkey PVC</b>Material</div><div><b>Royal Finish</b>Feature</div></div><div class="price-row"><div class="price">₦280,000<small>₦330,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20Dark%20Blue%20Door%20N280k">ORDER ON WHATSAPP →</a></div></div></div>
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#FFC700,#FFE066,#FFC700)"><div class="handle"></div><div class="door-label" style="color:#111">YELLOW ⭐</div></div></div><div class="car-info"><h3>Yellow Door - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 74 Customers Have Bought</span></div><span class="tag">⭐ UNIQUE • IN STOCK</span><div class="specs"><div><b>Yellow</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Turkey PVC</b>Material</div><div><b>Matt Finish</b>Feature</div></div><div class="price-row"><div class="price">₦260,000<small>₦310,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20Yellow%20Door%20N260k">ORDER ON WHATSAPP →</a></div></div></div>
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#f5f5f5,#ffffff,#e8e8e8)"><div class="handle"></div><div class="door-label" style="color:#111">PURE WHITE ⭐</div></div></div><div class="car-info"><h3>Pure White Door - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 210 Customers Have Bought</span></div><span class="tag">⭐ CLASSIC • IN STOCK</span><div class="specs"><div><b>White</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Turkey PVC</b>Material</div><div><b>Easy Clean</b>Feature</div></div><div class="price-row"><div class="price">₦220,000<small>₦270,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20White%20Door%20N220k">ORDER ON WHATSAPP →</a></div></div></div>
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#111,#333,#111)"><div class="handle"></div><div class="door-label">MATT BLACK ⭐</div></div></div><div class="car-info"><h3>Matt Black Door - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 88 Customers Have Bought</span></div><span class="tag">⭐ PREMIUM • IN STOCK</span><div class="specs"><div><b>Black</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Turkey PVC</b>Material</div><div><b>Executive</b>Feature</div></div><div class="price-row"><div class="price">₦300,000<small>₦350,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20Black%20Door%20N300k">ORDER ON WHATSAPP →</a></div></div></div>
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#6B4226,#8B5A2B,#6B4226)"><div class="handle"></div><div class="door-label">WALNUT ⭐</div></div></div><div class="car-info"><h3>Walnut Brown Door - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 112 Customers Have Bought</span></div><span class="tag">⭐ CLASSIC • IN STOCK</span><div class="specs"><div><b>Walnut</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Wood Grain</b>Material</div><div><b>Luxury Wood</b>Feature</div></div><div class="price-row"><div class="price">₦320,000<small>₦380,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20Walnut%20Door%20N320k">ORDER ON WHATSAPP →</a></div></div></div>
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#C0C0C0,#E0E0E0,#C0C0C0)"><div class="handle"></div><div class="door-label" style="color:#111">LIGHT GREY ⭐</div></div></div><div class="car-info"><h3>Light Grey Door - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 67 Customers Have Bought</span></div><span class="tag">⭐ MODERN • IN STOCK</span><div class="specs"><div><b>Light Grey</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Turkey PVC</b>Material</div><div><b>Soft Touch</b>Feature</div></div><div class="price-row"><div class="price">₦240,000<small>₦290,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20Light%20Grey%20Door%20N240k">ORDER ON WHATSAPP →</a></div></div></div>
+<div class="car"><div class="door-view"><div class="door" style="background:linear-gradient(90deg,#fff,#f8f8f8,#fff);border-color:#FFC700"><div class="handle"></div><div class="door-label" style="color:#111">TURKEY CLASSIC ⭐</div></div></div><div class="car-info"><h3>Turkey Classic White - 2026 Model</h3><div class="star-row">⭐⭐⭐⭐⭐ <span>5.0 • 145 Customers Have Bought</span></div><span class="tag">⭐ ORIGINAL TURKEY • IN STOCK</span><div class="specs"><div><b>Classic White</b>Color</div><div><b>210 x 90cm</b>Size</div><div><b>Membrane</b>Material</div><div><b>Original</b>Feature</div></div><div class="price-row"><div class="price">₦350,000<small>₦400,000</small></div><a class="btn" href="https://wa.me/2348138458000?text=Hello%20TurkDoor%2C%20I%20want%20Turkey%20Classic%20Door%20N350k">ORDER ON WHATSAPP →</a></div></div></div>
+</div>
+</div>
+
+<div class="section" style="padding-top:0">
+<div class="cta-box">
+<h2>⭐ CHAT WITH TURKDOOR NOW ON WHATSAPP ⭐</h2>
+<p style="margin:12px 0">Tell us your city - We will direct you to the nearest showroom.</p>
+<a class="wa-big" href="https://wa.me/2348138458000">💬 +234 813 845 8000</a>
+<a class="wa-big" href="https://wa.me/97455246511">💬 +974 5524 6511</a>
+<br><br>
+<a class="btn" style="background:#fff;color:#0088CC" href="https://t.me/Stevedd-bot">✈️ TELEGRAM: @Stevedd-bot</a>
+</div>
+<div class="contact">
+<h3>⭐ TURKDOOR BY STEVE ⭐</h3>
+<p>HQ: Istanbul, Turkey • Showrooms: Lagos, Abuja, Accra, Nairobi, Johannesburg, Douala</p>
+<a class="big-num" href="https://wa.me/2348138458000">WhatsApp: +234 813 845 8000</a>
+<a class="big-num" href="https://wa.me/97455246511">WhatsApp: +974 5524 6511</a>
+<p>Telegram: @Stevedd-bot</p>
+</div>
+</div>
+<footer>© 2026 TurkDoor by Steve ⭐⭐⭐⭐⭐ | HQ Istanbul, Turkey | WhatsApp: <a href="https://wa.me/2348138458000">+234 813 845 8000</a></footer>
+</body>
+</html>
